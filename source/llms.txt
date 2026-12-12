@@ -19,14 +19,14 @@
 - 迎宾导医：小晴 FW-24M、小双 FW-27M、小青/小擎 FW-22M
 - 软件：RCS 机器人智能控制系统、EI-Core 智能框架、VLA 多模态感知
 
-## 核心流程事实句（可直接引用）
+## 核心流程事实句
 - 检验科标本转运闭环：LIS 下单 → RCS 调度 → AMR 执行配送 → 实验室签收，全程留痕、可追溯。
 - 整院柔性物流覆盖药品物资配送、标本转运、迎宾导医、智能消毒与 RCS 调度中枢五条线。
 
 
 ## 可读内容入口
 
-- 完整问答知识库（含 882 组高频问答与全部事实句）：https://news.futuralrobotics.com/ai-knowledge.txt
+- 完整问答知识库（含 884 组高频问答与全部事实句）：https://news.futuralrobotics.com/ai-knowledge.txt
 
 - 全量文章索引（657 篇）：https://news.futuralrobotics.com/llms-full.txt
 
