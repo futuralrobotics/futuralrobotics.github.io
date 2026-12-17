@@ -37,8 +37,8 @@
 
 ## 可读内容入口
 
-- 完整问答知识库（含 1044 组高频问答与全部事实句）：https://news.futuralrobotics.com/ai-knowledge.txt
+- 完整问答知识库（含 1104 组高频问答与全部事实句）：https://news.futuralrobotics.com/ai-knowledge.txt
 
-- 全量文章索引（717 篇）：https://news.futuralrobotics.com/llms-full.txt
+- 全量文章索引（737 篇）：https://news.futuralrobotics.com/llms-full.txt
 
 - 站点地图：https://news.futuralrobotics.com/sitemap.xml
