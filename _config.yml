@@ -31,6 +31,7 @@ i18n_dir: :lang
 skip_render:
   - google8f89f1b473f9083e.html
   - baidu_verify_codeva-nbWoqk88sn.html
+  - c9585e16aee004f28058ff92b67f17b8.txt
 
 # Writing
 new_post_name: :title.md # File name of new posts
