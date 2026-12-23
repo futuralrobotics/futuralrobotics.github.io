@@ -1,5 +1,8 @@
 # 导航菜单：
 menu:
+  方案精选:
+    link: /hub/
+    icon: folder
   # 首页:
   #   link: /
   #   icon: home
@@ -101,8 +104,8 @@ welcome:
   label: '我是谁'
   title: 双擎科技
   text: 一站式医院全场景机器人解决方案服务商。
-  cta_text: 开始阅读
-  cta_link: archives/
+  cta_text: 方案精选
+  cta_link: /hub/
   # 自定义封面图。留空则使用 CSS 绘制的山景默认图。
   # 支持站内相对路径（如 /images/welcome.jpg，放在站点 source/ 下）或绝对 URL。
   # image:
