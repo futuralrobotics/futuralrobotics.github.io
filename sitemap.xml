@@ -2,12 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://news.futuralrobotics.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/hub/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-886/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-894/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-897/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-893/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-896/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-889/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-892/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -61,23 +96,8 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/23/2026-12-23-850/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/23/2026-12-23-856/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/23/2026-12-23-853/</loc>
     <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/22/2026-12-22-827/</loc>
-    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -111,17 +131,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/20/2026-12-20-780/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/20/2026-12-20-786/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/20/2026-12-20-791/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -132,16 +142,6 @@
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/19/2026-12-19-765/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/19/2026-12-19-773/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/19/2026-12-19-771/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
   </url>
