@@ -56,6 +56,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-928/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-921/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -67,11 +72,6 @@
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-936/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-928/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -96,12 +96,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-902/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-906/</loc>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-913/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -116,7 +111,12 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-913/</loc>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-902/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-906/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -128,6 +128,16 @@
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-916/</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-914/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-896/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -151,11 +161,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-896/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-889/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -171,7 +176,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-877/</loc>
+    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-868/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -186,7 +191,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-868/</loc>
+    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-877/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -213,11 +218,6 @@
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/02/2026-12-02-447/</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/01/2026-12-01-437/</loc>
-    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -256,12 +256,12 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-242/</loc>
+    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-239/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-239/</loc>
+    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-242/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
   </url>
