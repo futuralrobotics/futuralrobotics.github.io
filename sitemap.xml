@@ -56,11 +56,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-928/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-921/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -72,6 +67,11 @@
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-936/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/27/2026-12-27-928/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -96,6 +96,16 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-902/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-906/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-913/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -107,16 +117,6 @@
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-908/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-902/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://news.futuralrobotics.com/2026/12/26/2026-12-26-906/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -156,11 +156,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-893/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/25/2026-12-25-889/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -172,6 +167,11 @@
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-866/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-877/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -191,11 +191,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-877/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/12/24/2026-12-24-869/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -203,6 +198,11 @@
   <url>
     <loc>https://news.futuralrobotics.com/2026/12/20/2026-12-20-786/</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/12/18/2026-12-18-740/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -256,17 +256,17 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-239/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-242/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-235/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://news.futuralrobotics.com/2026/11/23/2026-11-23-239/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
   </url>
